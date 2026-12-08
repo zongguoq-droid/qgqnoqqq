@@ -1,0 +1,24 @@
+# ===== 大数据与二进制产物：留在本地，不入库 =====
+datasets/
+det/
+track/
+onnx/
+models/
+_old_leaky_20261208/
+debug/
+repos/
+
+# 校准集图片（清单 txt/csv 入库，图不入库）
+calib/imgs_*/
+# 对齐集图片与 npz（清单 txt 入库）
+align/images_*/
+align/*.npz
+
+# 模型文件（MD5 清单与 quantization.cfg 入库，权重/中间格式不入库）
+rknn/*.rknn
+rknn/hybrid_cfg/*.model
+rknn/hybrid_cfg/*.data
+
+# Python 缓存
+__pycache__/
+*.py[cod]

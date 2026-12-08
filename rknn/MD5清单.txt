@@ -1,0 +1,29 @@
+# RKNN 模型 MD5 清单
+# 2026-12-07 20:13 生成；2026-12-08 17:50 更新：s / tiny 的 INT8 用"无泄漏校准集"重转，MD5 已替换
+# 体积单位：MiB（1048576 字节）
+# MD5 文件名 大小(MiB)
+
+# ---- nano（不进入主表，留作量化敏感性分析证据）----
+a6d29f0db892830991bc8e1fe3276b1e  yolox_nano_mot17_fp_nofocus.rknn  3.41
+35d100e43579327e1367be98f9835b1c  yolox_nano_mot17_fp_opt0_c1.rknn  3.14
+60db8e4c7d7a44383eb7e971be06bb72  yolox_nano_mot17_fp.rknn  3.42
+3678130085f69f24f22f2b910ce8fc76  yolox_nano_mot17_i8_head.rknn  2.63
+c9214763befc6d1b92cc0b289d195ff8  yolox_nano_mot17_i8_hybrid.rknn  2.51
+eca6a7b037eb671b7529e7bb031e5378  yolox_nano_mot17_i8_mmse.rknn  2.49
+b7bfd2831004be7efc153c2dabe33b68  yolox_nano_mot17_i8.rknn  2.49
+
+# ---- s ----
+0a1bb422e92f052a111d35530572af0b  yolox_s_mot17_fp.rknn  19.02
+aeb1b3b63bcbe9c54558bcf16e318b0e  yolox_s_mot17_i8.rknn  10.02
+
+# ---- 消融 A 专用（COCO 20 张默认校准集，仅用于校准集对比，不进主表）----
+5a75a39fa02d2888406b12775b2bd480  yolox_s_mot17_i8_coco20.rknn  10.02
+
+# ---- tiny ----
+b0167aa2ef8dfb4360b617d4b97759bb  yolox_tiny_mot17_fp.rknn  11.03
+4f30ff93b9e5b0fb30c133065c3a7460  yolox_tiny_mot17_i8.rknn  6.13
+
+# ---- 归档：泄漏校准集版本（已弃用，仅留档对比）----
+# 路径 work\_old_leaky_20261208\rknn\
+# 0ddc0fd6441595415766457c9bee6b4a  yolox_s_mot17_i8.rknn  10.02
+# 11a0a64186466ff05078ad963abf7969  yolox_tiny_mot17_i8.rknn  6.13
